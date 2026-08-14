@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Videos
+videos/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Virtual environment
+venv/

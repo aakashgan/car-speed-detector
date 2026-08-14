@@ -1,0 +1,198 @@
+[
+  {
+    "track_id": 2,
+    "vehicle_class": "car",
+    "start_time": 1.178720429848251,
+    "end_time": 1.3216433655899007,
+    "speed_mph": 75.12658443714713
+  },
+  {
+    "track_id": 9,
+    "vehicle_class": "car",
+    "start_time": 2.9137903241901046,
+    "end_time": 3.054076785493827,
+    "speed_mph": 76.53847634486655
+  },
+  {
+    "track_id": 30,
+    "vehicle_class": "car",
+    "start_time": 15.977106170748952,
+    "end_time": 16.113797927689593,
+    "speed_mph": 78.55127653866317
+  },
+  {
+    "track_id": 40,
+    "vehicle_class": "truck",
+    "start_time": 17.351320236258083,
+    "end_time": 17.48219159577411,
+    "speed_mph": 82.0447807656873
+  },
+  {
+    "track_id": 45,
+    "vehicle_class": "car",
+    "start_time": 18.824215834100144,
+    "end_time": 18.94059184771581,
+    "speed_mph": 92.2639611583538
+  },
+  {
+    "track_id": 56,
+    "vehicle_class": "car",
+    "start_time": 21.417409939317846,
+    "end_time": 21.526917988163348,
+    "speed_mph": 98.05043659529187
+  },
+  {
+    "track_id": 64,
+    "vehicle_class": "car",
+    "start_time": 24.391054556650243,
+    "end_time": 24.504779162144438,
+    "speed_mph": 94.415029652911
+  },
+  {
+    "track_id": 68,
+    "vehicle_class": "car",
+    "start_time": 26.67871132212144,
+    "end_time": 26.80896594826855,
+    "speed_mph": 82.43324876517816
+  },
+  {
+    "track_id": 71,
+    "vehicle_class": "bus",
+    "start_time": 29.05458415704666,
+    "end_time": 29.167115128249367,
+    "speed_mph": 95.41650520955889
+  },
+  {
+    "track_id": 78,
+    "vehicle_class": "car",
+    "start_time": 32.877083228231,
+    "end_time": 33.040658869782476,
+    "speed_mph": 65.64126478832195
+  },
+  {
+    "track_id": 85,
+    "vehicle_class": "car",
+    "start_time": 36.8039596844899,
+    "end_time": 36.962080305212616,
+    "speed_mph": 67.90583006139944
+  },
+  {
+    "track_id": 88,
+    "vehicle_class": "car",
+    "start_time": 38.52368701923077,
+    "end_time": 38.70405472717499,
+    "speed_mph": 59.53012389180292
+  },
+  {
+    "track_id": 92,
+    "vehicle_class": "car",
+    "start_time": 40.182131876389846,
+    "end_time": 40.33032430279982,
+    "speed_mph": 72.45520071514993
+  },
+  {
+    "track_id": 98,
+    "vehicle_class": "car",
+    "start_time": 42.08007631044239,
+    "end_time": 42.20019074169099,
+    "speed_mph": 89.39235600905326
+  },
+  {
+    "track_id": 103,
+    "vehicle_class": "car",
+    "start_time": 42.29021701754603,
+    "end_time": 42.41310389109347,
+    "speed_mph": 87.37558121579677
+  },
+  {
+    "track_id": 109,
+    "vehicle_class": "car",
+    "start_time": 45.47893830961504,
+    "end_time": 45.62722783840388,
+    "speed_mph": 72.40775587930648
+  },
+  {
+    "track_id": 115,
+    "vehicle_class": "car",
+    "start_time": 47.0632642336059,
+    "end_time": 47.17719645253432,
+    "speed_mph": 94.24298149363737
+  },
+  {
+    "track_id": 143,
+    "vehicle_class": "car",
+    "start_time": 59.001710418871255,
+    "end_time": 59.1217603945215,
+    "speed_mph": 89.44035133569757
+  },
+  {
+    "track_id": 145,
+    "vehicle_class": "bus",
+    "start_time": 59.730641435441534,
+    "end_time": 59.83822417227834,
+    "speed_mph": 99.80515755318454
+  },
+  {
+    "track_id": 150,
+    "vehicle_class": "car",
+    "start_time": 61.760678660670195,
+    "end_time": 61.87587576357127,
+    "speed_mph": 93.2081773724842
+  },
+  {
+    "track_id": 182,
+    "vehicle_class": "bus",
+    "start_time": 71.68430097286226,
+    "end_time": 71.8206996077584,
+    "speed_mph": 78.7200840255912
+  },
+  {
+    "track_id": 188,
+    "vehicle_class": "car",
+    "start_time": 72.04072264571599,
+    "end_time": 72.14949487066431,
+    "speed_mph": 98.7137295858482
+  },
+  {
+    "track_id": 194,
+    "vehicle_class": "car",
+    "start_time": 73.39839076056614,
+    "end_time": 73.4933666573922,
+    "speed_mph": 113.0530203854227
+  },
+  {
+    "track_id": 214,
+    "vehicle_class": "bus",
+    "start_time": 74.43601777455078,
+    "end_time": 74.5287636069256,
+    "speed_mph": 115.7713691824656
+  },
+  {
+    "track_id": 233,
+    "vehicle_class": "motorcycle",
+    "start_time": 78.75176309130559,
+    "end_time": 78.88846094936414,
+    "speed_mph": 78.54777062710615
+  },
+  {
+    "track_id": 237,
+    "vehicle_class": "car",
+    "start_time": 79.89021890519122,
+    "end_time": 80.05614434091265,
+    "speed_mph": 64.71166975283097
+  },
+  {
+    "track_id": 243,
+    "vehicle_class": "car",
+    "start_time": 81.29682945944637,
+    "end_time": 81.46328681027967,
+    "speed_mph": 64.50488336050178
+  },
+  {
+    "track_id": 251,
+    "vehicle_class": "bus",
+    "start_time": 81.39784080030321,
+    "end_time": 81.51780222070309,
+    "speed_mph": 89.50637600162325
+  }
+]
